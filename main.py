@@ -5,7 +5,7 @@ import json
 
 #AYARLAR
 URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
-API_ANAHTARI = "API_KEYINIZI_BURAYA_YAPISTIRIN"
+API_ANAHTARI = "AIzaSyAVk9zYZZep9HdMYj_lZevdn8HpviEsmmk"
 
 def ai_sorusunu_sor(event=None):
     metin = giris_kutusu.get("1.0", tk.END).strip()
